@@ -1,0 +1,5 @@
+﻿"id";"curso";"asignatura";"tema";"concepto";"nivel";"tipo";"pregunta";"opciones";"respuesta_correcta";"extra";"activa"
+"3EP-LEN-0301";"3EP";"Lengua";"Dictado y ortografía";"Dictado y ortografía";"2";"pronunciar";"Escucha el audio y repite la oración completa.";"";"El campo está verde.";"{""tts"": ""El campo está verde."", ""lang"": ""es-ES""}";"1"
+"3EP-LEN-0302";"3EP";"Lengua";"Dictado y ortografía";"Dictado y ortografía";"3";"escribir";"Escucha el dictado y escribe exactamente la oración.";"";"El campo está verde.";"{""tts"": ""El campo está verde."", ""lang"": ""es-ES""}";"1"
+"3EP-LEN-0309";"3EP";"Lengua";"Dictado y ortografía";"Dictado y ortografía";"2";"pronunciar";"Escucha el audio y repite la oración completa.";"";"La lámpara ilumina la mesa.";"{""tts"": ""La lámpara ilumina la mesa."", ""lang"": ""es-ES""}";"1"
+"3EP-LEN-0310";"3EP";"Lengua";"Dictado y ortografía";"Dictado y ortografía";"3";"escribir";"Escucha el dictado y escribe exactamente la oración.";"";"La lámpara ilumina la mesa.";"{""tts"": ""La lámpara ilumina la mesa."", ""lang"": ""es-ES""}";"1"
